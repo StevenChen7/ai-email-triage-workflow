@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Email Triage Workflow</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="panel input">
+      <p class="eyebrow">AI operations automation</p>
+      <h1>AI Email Triage Workflow</h1>
+      <label>Sender
+        <input id="sender" placeholder="recruiter@company.com">
+      </label>
+      <label>Subject
+        <input id="subject" placeholder="Interview follow-up">
+      </label>
+      <label>Email Body
+        <textarea id="body"></textarea>
+      </label>
+      <div class="actions">
+        <button id="sample">Load Sample</button>
+        <button id="triage" class="primary">Triage Email</button>
+        <button id="clear">Clear</button>
+      </div>
+    </section>
+
+    <section class="panel output">
+      <div class="metrics">
+        <div><span>Category</span><strong id="category">--</strong></div>
+        <div><span>Urgency</span><strong id="urgency">--</strong></div>
+        <div><span>Deadline</span><strong id="deadline">--</strong></div>
+      </div>
+      <section class="card">
+        <h2>Action Items</h2>
+        <pre id="actionsOut"></pre>
+      </section>
+      <section class="card">
+        <h2>Draft Reply</h2>
+        <pre id="reply"></pre>
+      </section>
+      <section class="card">
+        <h2>Tracker Row</h2>
+        <pre id="tracker"></pre>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

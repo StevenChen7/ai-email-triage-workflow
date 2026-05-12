@@ -1,0 +1,18 @@
+{
+  "name": "ai-email-triage-workflow",
+  "version": "1.0.0",
+  "description": "An AI workflow automation MVP for email classification, action extraction, reply drafting, and follow-up tracking.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run-tests.mjs"
+  },
+  "keywords": [
+    "ai-automation",
+    "email-triage",
+    "workflow-automation",
+    "operations",
+    "human-in-the-loop"
+  ],
+  "author": "Zhuo Chen",
+  "license": "MIT"
+}
